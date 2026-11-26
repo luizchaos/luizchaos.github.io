@@ -161,6 +161,7 @@ window.CONTENT = {
         GoAnimePlayer: "Desktop app for Linux, macOS and Windows that searches anime, series and movies with the GoAnime library and plays episodes in mpv.",
         "claude-skills": "Agent Skills for Claude: civil case analysis from audio, video, photos and PDFs, and an Evernote knowledge base.",
         "xiaomi-buds-app-mac": "macOS menu bar app (SwiftUI + IOBluetooth) for Redmi Buds: battery, noise control, equalizer and other earbud settings.",
+        tcc: "Final paper: prediction algorithms applied to Pernambuco ombudsman data.",
       },
     },
     skills: {
@@ -360,6 +361,7 @@ window.CONTENT = {
         GoAnimePlayer: "App desktop para Linux, macOS e Windows que busca animes, séries e filmes com a biblioteca GoAnime e toca os episódios no mpv.",
         "claude-skills": "Agent Skills para o Claude: análise de casos cíveis a partir de áudios, vídeos, fotos e PDFs, e base de conhecimento no Evernote.",
         "xiaomi-buds-app-mac": "App de barra de menus do macOS (SwiftUI + IOBluetooth) para os Redmi Buds: bateria, controle de ruído, equalizador e outros ajustes dos fones.",
+        tcc: "TCC: algoritmos de predição aplicados aos dados da Ouvidoria de Pernambuco.",
       },
     },
     skills: {
@@ -416,6 +418,7 @@ window.SHARED = {
     { repo: "GoAnimePlayer", lang: "Go", tags: ["Desktop", "mpv"] },
     { repo: "claude-skills", lang: "Python", tags: ["Claude", "Agent Skills"] },
     { repo: "xiaomi-buds-app-mac", lang: "Swift", tags: ["SwiftUI", "Bluetooth", "macOS"] },
+    { repo: "tcc", lang: "Python", tags: ["Machine Learning", "Jupyter"] },
   ],
   skills: {
     languages: ["Python", "Java", "C#", "JavaScript", "TypeScript", "PHP", "Bash"],
