@@ -157,11 +157,10 @@ window.CONTENT = {
       code: "Code",
       items: {
         "desktop-agent": "MCP server that lets Claude Desktop act on Windows: Playwright for the browser, UI Automation for the desktop, with a kill switch and safety rules. Long-term goal: NVDA screen reader integration.",
-        tcc: "Final paper: prediction algorithms applied to Pernambuco ombudsman data.",
-        "capvideo-bot": "Telegram bot that processes video, photo and text messages in real time. Dockerized, with structured logging.",
-        "transactions-routine": "REST API for card accounts and transactions (purchases, withdrawals, payments) with Docker Compose and MySQL.",
-        TelegramStatusBot: "Monitors a list of websites and sends a Telegram alert when any of them goes down.",
-        "git-merge-request": "CLI tool to open GitLab Merge Requests straight from the terminal.",
+        "avell-custom-control-center": "Open replacement for Avell Custom Control on Windows: software fan curves with safety fallbacks, 4-zone keyboard RGB, a system dashboard and a tray app.",
+        GoAnimePlayer: "Desktop app for Linux, macOS and Windows that searches anime, series and movies with the GoAnime library and plays episodes in mpv.",
+        "claude-skills": "Agent Skills for Claude: civil case analysis from audio, video, photos and PDFs, and an Evernote knowledge base.",
+        "xiaomi-buds-app-mac": "macOS menu bar app (SwiftUI + IOBluetooth) for Redmi Buds: battery, noise control, equalizer and other earbud settings.",
       },
     },
     skills: {
@@ -357,11 +356,10 @@ window.CONTENT = {
       code: "Código",
       items: {
         "desktop-agent": "Servidor MCP que permite ao Claude Desktop agir no Windows: Playwright no navegador, UI Automation no desktop, com kill switch e regras de segurança. Objetivo: integração com o leitor de tela NVDA.",
-        tcc: "TCC: algoritmos de predição aplicados aos dados da Ouvidoria de Pernambuco.",
-        "capvideo-bot": "Bot do Telegram que processa vídeos, fotos e textos em tempo real. Com Docker e logging estruturado.",
-        "transactions-routine": "API REST de contas e transações de cartão (compras, saques, pagamentos) com Docker Compose e MySQL.",
-        TelegramStatusBot: "Monitora uma lista de sites e envia alerta no Telegram quando algum cai.",
-        "git-merge-request": "Ferramenta de linha de comando para abrir Merge Requests no GitLab direto do terminal.",
+        "avell-custom-control-center": "Substituto aberto do Avell Custom Control no Windows: curvas de ventoinha por software com proteções, RGB do teclado em 4 zonas, dashboard do sistema e app na bandeja.",
+        GoAnimePlayer: "App desktop para Linux, macOS e Windows que busca animes, séries e filmes com a biblioteca GoAnime e toca os episódios no mpv.",
+        "claude-skills": "Agent Skills para o Claude: análise de casos cíveis a partir de áudios, vídeos, fotos e PDFs, e base de conhecimento no Evernote.",
+        "xiaomi-buds-app-mac": "App de barra de menus do macOS (SwiftUI + IOBluetooth) para os Redmi Buds: bateria, controle de ruído, equalizador e outros ajustes dos fones.",
       },
     },
     skills: {
@@ -414,11 +412,10 @@ window.SHARED = {
   avatar: "https://avatars.githubusercontent.com/u/25927439?v=4",
   projects: [
     { repo: "desktop-agent", lang: "Python", tags: ["MCP", "Playwright", "pywinauto"], featured: true },
-    { repo: "tcc", lang: "Python", tags: ["Machine Learning", "Jupyter"] },
-    { repo: "capvideo-bot", lang: "Python", tags: ["Telegram", "Docker"] },
-    { repo: "transactions-routine", lang: "Java", tags: ["Spring", "MySQL", "Docker"] },
-    { repo: "TelegramStatusBot", lang: "Python", tags: ["Monitoring", "Telegram"] },
-    { repo: "git-merge-request", lang: "Python", tags: ["CLI", "GitLab"] },
+    { repo: "avell-custom-control-center", lang: "C#", tags: ["Windows", "Hardware", "WPF"] },
+    { repo: "GoAnimePlayer", lang: "Go", tags: ["Desktop", "mpv"] },
+    { repo: "claude-skills", lang: "Python", tags: ["Claude", "Agent Skills"] },
+    { repo: "xiaomi-buds-app-mac", lang: "Swift", tags: ["SwiftUI", "Bluetooth", "macOS"] },
   ],
   skills: {
     languages: ["Python", "Java", "C#", "JavaScript", "TypeScript", "PHP", "Bash"],
