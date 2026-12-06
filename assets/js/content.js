@@ -158,7 +158,7 @@ window.CONTENT = {
       items: {
         "desktop-agent": "MCP server that lets Claude Desktop act on Windows: Playwright for the browser, UI Automation for the desktop, with a kill switch and safety rules. Long-term goal: NVDA screen reader integration.",
         "avell-custom-control-center": "Open replacement for Avell Custom Control on Windows: software fan curves with safety fallbacks, 4-zone keyboard RGB, a system dashboard and a tray app.",
-        GoAnimePlayer: "Desktop app for Linux, macOS and Windows that searches anime, series and movies with the GoAnime library and plays episodes in mpv.",
+        BichoBot: "Bot that watches for new jogo do bicho results by web scraping and sends them to Telegram.",
         "claude-skills": "Agent Skills for Claude: civil case analysis from audio, video, photos and PDFs, and an Evernote knowledge base.",
         "xiaomi-buds-app-mac": "macOS menu bar app (SwiftUI + IOBluetooth) for Redmi Buds: battery, noise control, equalizer and other earbud settings.",
         tcc: "Final paper: prediction algorithms applied to Pernambuco ombudsman data.",
@@ -358,7 +358,7 @@ window.CONTENT = {
       items: {
         "desktop-agent": "Servidor MCP que permite ao Claude Desktop agir no Windows: Playwright no navegador, UI Automation no desktop, com kill switch e regras de segurança. Objetivo: integração com o leitor de tela NVDA.",
         "avell-custom-control-center": "Substituto aberto do Avell Custom Control no Windows: curvas de ventoinha por software com proteções, RGB do teclado em 4 zonas, dashboard do sistema e app na bandeja.",
-        GoAnimePlayer: "App desktop para Linux, macOS e Windows que busca animes, séries e filmes com a biblioteca GoAnime e toca os episódios no mpv.",
+        BichoBot: "Bot que acompanha os novos resultados do jogo do bicho por web scraping e envia para o Telegram.",
         "claude-skills": "Agent Skills para o Claude: análise de casos cíveis a partir de áudios, vídeos, fotos e PDFs, e base de conhecimento no Evernote.",
         "xiaomi-buds-app-mac": "App de barra de menus do macOS (SwiftUI + IOBluetooth) para os Redmi Buds: bateria, controle de ruído, equalizador e outros ajustes dos fones.",
         tcc: "TCC: algoritmos de predição aplicados aos dados da Ouvidoria de Pernambuco.",
@@ -415,7 +415,7 @@ window.SHARED = {
   projects: [
     { repo: "desktop-agent", lang: "Python", tags: ["MCP", "Playwright", "pywinauto"], featured: true },
     { repo: "avell-custom-control-center", lang: "C#", tags: ["Windows", "Hardware", "WPF"] },
-    { repo: "GoAnimePlayer", lang: "Go", tags: ["Desktop", "mpv"] },
+    { repo: "BichoBot", lang: "Python", tags: ["Telegram", "Web Scraping"] },
     { repo: "claude-skills", lang: "Python", tags: ["Claude", "Agent Skills"] },
     { repo: "xiaomi-buds-app-mac", lang: "Swift", tags: ["SwiftUI", "Bluetooth", "macOS"] },
     { repo: "tcc", lang: "Python", tags: ["Machine Learning", "Jupyter"] },
