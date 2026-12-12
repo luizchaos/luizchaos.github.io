@@ -408,7 +408,7 @@ window.CONTENT = {
 /* Language-independent data */
 window.SHARED = {
   name: "Luiz Henrique Carvalho",
-  email: "luizchaos@gmail.com",
+  email: "luizhtcarvalho.dev@gmail.com",
   github: "https://github.com/luizchaos",
   linkedin: "https://www.linkedin.com/in/luiz-henrique-t-carvalho/",
   avatar: "https://avatars.githubusercontent.com/u/25927439?v=4",
