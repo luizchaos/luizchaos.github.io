@@ -57,8 +57,6 @@
   }
 
   /* ---------- Renderers ---------- */
-  const chevron =
-    '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   const repoIcon =
     '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M9 7h6"/></svg>';
 
@@ -67,25 +65,13 @@
       .map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)
       .join("");
 
-    $("#impactList").innerHTML = t.impact.items
-      .map((i) => `<article class="impact-card reveal"><div class="impact-value">${esc(i.value)}</div><p>${esc(i.label)}</p></article>`)
-      .join("");
-
     $("#experienceList").innerHTML = t.experience.items
       .map(
-        (job, ji) => `
+        (job) => `
         <li class="tl-item reveal">
           <div class="tl-head"><h3>${esc(job.company)}</h3><span class="tl-period">${esc(job.period)}</span></div>
           <p class="tl-role">${esc(job.role)}</p>
-          ${job.projects
-            .map(
-              (p, pi) => `
-            <details class="tl-project"${ji === 0 && pi === 0 ? " open" : ""}>
-              <summary><span><span class="p-name">${esc(p.name)}</span><span class="p-sum">${esc(p.summary)}</span></span>${chevron}</summary>
-              <ul>${p.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
-            </details>`
-            )
-            .join("")}
+          <p class="tl-summary">${esc(job.summary)}</p>
         </li>`
       )
       .join("");
