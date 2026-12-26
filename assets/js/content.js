@@ -1,18 +1,17 @@
 /*
  * All site copy lives here, one object per language.
  * Static strings are bound through [data-i18n="key"] in index.html;
- * lists (impact, experience, projects, education) are rendered by main.js.
+ * lists (experience, projects, education) are rendered by main.js.
  */
 window.CONTENT = {
   en: {
     meta: {
       title: "Luiz Henrique Carvalho · Senior Software Engineer",
       description:
-        "Senior Software Engineer in Recife, Brazil. Backend, microservices, distributed systems, Kubernetes and DevOps.",
+        "Senior Software Engineer. Backend, microservices, distributed systems, Kubernetes and DevOps.",
     },
     nav: {
       about: "About",
-      impact: "Impact",
       experience: "Experience",
       projects: "Projects",
       skills: "Skills",
@@ -25,27 +24,16 @@ window.CONTENT = {
         "Backend, microservices and distributed systems. I like owning a service from the architecture diagram all the way to the Grafana dashboard.",
       ctaContact: "Get in touch",
       ctaProjects: "See projects",
-      location: "Recife, Brazil",
       available: "Open to opportunities",
     },
     about: {
       title: "About me",
-      p1: "I'm a Software Engineer at CESAR in Recife, Brazil, with 10+ years building software, from public-sector systems for the State of Pernambuco to global Lenovo platforms that manage millions of servers.",
+      p1: "I'm a software engineer with 10+ years building software, from public-sector systems to large-scale global platforms.",
       p2: "My focus is backend development, microservices, distributed systems and DevOps. I help shape architecture decisions, build CI/CD pipelines, run Kubernetes on bare metal and design asynchronous workflows. I regularly step in as Tech Lead, have served as Scrum Master for globally distributed teams, and work in English every day.",
       facts: [
         ["Role", "Senior Software Engineer"],
-        ["Company", "CESAR · Lenovo projects"],
         ["Focus", "Backend · Distributed Systems · DevOps"],
         ["Languages", "Portuguese (native) · English (advanced)"],
-      ],
-    },
-    impact: {
-      title: "Impact highlights",
-      items: [
-        { value: "days → <1h", label: "Firmware & driver build and packaging time, enabling updates for millions of Lenovo servers worldwide" },
-        { value: "2h → 30min", label: "ServiceNow ↔ XClarity One sync, by batching requests (up to 200 devices) and adding caching" },
-        { value: "~25%", label: "Of the original device sync processing time" },
-        { value: "5,000", label: "Devices per XClarity One Hub supported by the platform I contributed to" },
       ],
     },
     experience: {
@@ -55,98 +43,25 @@ window.CONTENT = {
           company: "CESAR",
           role: "Software Engineer",
           period: "Oct 2020 – Present",
-          projects: [
-            {
-              name: "Lenovo Labrador",
-              summary: "Firmware & driver build automation for Lenovo servers",
-              bullets: [
-                "Took part in architecture decisions and built Python/Flask microservices and their REST APIs",
-                "Integrated with the GitHub GraphQL API to detect new drivers and trigger the build workflow",
-                "Set up a bare-metal Kubernetes cluster with kubeadm: CNI, Ingress, Volumes and Autoscaling",
-                "Designed a KVM-based Linux driver build system, automated with Flask and Paramiko",
-                "Built CI/CD with Jenkins, Nexus and Ansible, one pipeline per microservice",
-                "Grafana/Prometheus dashboards, Graylog logging, Control-M jobs, unit and smoke tests",
-                "Result: build & packaging went from days to under 1 hour",
-              ],
-            },
-            {
-              name: "Atlas / Lenovo XClarity One",
-              summary: "Global server management, analytics & failure prediction",
-              bullets: [
-                "Built microservices with Python/FastAPI and Node.js/Express in a globally distributed team",
-                "Asynchronous processing with RabbitMQ, including memory failure prediction workflows",
-                "Microservice owner: reviewed Merge Requests and made technical decisions",
-                "Designed a ServiceNow app with two-way integration (devices, events, incidents), secured with JWT, API Keys and RBAC",
-                "Batching and caching cut sync from ~2h to 30min (~25% of the original time)",
-                "Served as Scrum Master: Planning, Refinement and Scrum of Scrums",
-              ],
-            },
-            {
-              name: "Jabil · Market Intelligence",
-              summary: "Finding potential new customers with data",
-              bullets: [
-                "Data extraction, exploratory analysis, Decision Trees and Random Forest models",
-                "Dashboards with a Django backend and an Angular frontend",
-              ],
-            },
-            {
-              name: "Plataforma Jovem · Caixa Econômica Federal",
-              summary: "Banking MVP for users aged 12 to 17",
-              bullets: [
-                "Financial education and parental control features",
-                "Angular frontend, Spring Boot backend, later migrated to Quarkus",
-              ],
-            },
-          ],
+          summary: "Microservices in Python and Node.js, CI/CD pipelines, bare-metal Kubernetes and asynchronous processing, with international teams.",
         },
         {
           company: "Pitang Consultoria e Sistemas",
           role: "Software Developer",
           period: "Jun 2019 – Sep 2020",
-          projects: [
-            {
-              name: "Pernambuco State Department of Education",
-              summary: "Public services for citizens and public servants",
-              bullets: [
-                "Built Cartão Alimentação, Educa-PE, PE no Campus and Ganhe o Mundo",
-                "Worked on Educa-PE as public schools moved online during COVID-19",
-                "ETL with Pentaho Data Integration, DevOps and database work",
-                "Stack: C#, Docker, Linux/Windows Server, TFS, IIS, Jenkins",
-              ],
-            },
-          ],
+          summary: "Web systems, ETL and DevOps for public education services.",
         },
         {
           company: "Office of the Comptroller General of Pernambuco (SCGE-PE)",
           role: "Systems Development Support Coordinator",
           period: "2016 – 2019",
-          projects: [
-            {
-              name: "Transparency Portal & Ombudsman Office",
-              summary: "Public transparency for the State of Pernambuco",
-              bullets: [
-                "Dashboards and automated ETL for the Transparency Portal (thousands of daily visits)",
-                "Helped modernize the state's transparency platform",
-                "Built and supported tools for the state's ombudsman network",
-                "Stack: Java, Python, JavaScript, PHP, Pentaho",
-              ],
-            },
-          ],
+          summary: "Dashboards, automated ETL and tools for public transparency and ombudsman services.",
         },
         {
           company: "PERPART",
           role: "Software Developer · IT Support Intern",
           period: "2015 – 2016",
-          projects: [
-            {
-              name: "SISRF · Land Regularization System",
-              summary: "For the Meu Imóvel Legal program",
-              bullets: [
-                "Built SISRF with PHP and JavaScript",
-                "Supported Linux and Windows Server environments, automated tasks with Bash",
-              ],
-            },
-          ],
+          summary: "Web development with PHP and JavaScript, and support for Linux and Windows Server environments.",
         },
       ],
     },
@@ -179,8 +94,8 @@ window.CONTENT = {
     education: {
       title: "Education & certifications",
       items: [
-        { title: "B.Sc. in Information Systems", org: "UFRPE · 2021" },
-        { title: "Technical Degree in IT (Programming & Networking)", org: "Leiaut Carielo · 2016" },
+        { title: "B.Sc. in Information Systems", org: "UFRPE" },
+        { title: "Technical Degree in IT (Programming & Networking)", org: "Leiaut Carielo" },
         { title: "AI for Developers", org: "CESAR School" },
         { title: "Google Cloud Fundamentals", org: "Google Cloud" },
         { title: "Pentaho CE: Advanced Tools (PDI, CTools, PWS)", org: "Pentaho" },
@@ -208,11 +123,10 @@ window.CONTENT = {
     meta: {
       title: "Luiz Henrique Carvalho · Engenheiro de Software Sênior",
       description:
-        "Engenheiro de Software Sênior em Recife. Backend, microsserviços, sistemas distribuídos, Kubernetes e DevOps.",
+        "Engenheiro de Software Sênior. Backend, microsserviços, sistemas distribuídos, Kubernetes e DevOps.",
     },
     nav: {
       about: "Sobre",
-      impact: "Impacto",
       experience: "Experiência",
       projects: "Projetos",
       skills: "Stack",
@@ -225,27 +139,16 @@ window.CONTENT = {
         "Backend, microsserviços e sistemas distribuídos. Gosto de ser dono de um serviço do diagrama de arquitetura até o dashboard no Grafana.",
       ctaContact: "Fale comigo",
       ctaProjects: "Ver projetos",
-      location: "Recife, Brasil",
       available: "Aberto a oportunidades",
     },
     about: {
       title: "Sobre mim",
-      p1: "Sou Engenheiro de Software no CESAR, em Recife, com mais de 10 anos desenvolvendo software, de sistemas públicos para o Governo de Pernambuco a plataformas globais da Lenovo que gerenciam milhões de servidores.",
+      p1: "Sou engenheiro de software com mais de 10 anos de experiência, de sistemas públicos a plataformas globais de larga escala.",
       p2: "Meu foco é desenvolvimento backend, microsserviços, sistemas distribuídos e DevOps. Participo de decisões de arquitetura, construo pipelines de CI/CD, opero Kubernetes em bare metal e desenho fluxos assíncronos. Atuo com frequência como Tech Lead, já fui Scrum Master de times distribuídos globalmente e trabalho em inglês todos os dias.",
       facts: [
         ["Cargo", "Engenheiro de Software Sênior"],
-        ["Empresa", "CESAR · projetos Lenovo"],
         ["Foco", "Backend · Sistemas Distribuídos · DevOps"],
         ["Idiomas", "Português (nativo) · Inglês (avançado)"],
-      ],
-    },
-    impact: {
-      title: "Destaques de impacto",
-      items: [
-        { value: "dias → <1h", label: "Tempo de build e empacotamento de firmware e drivers, viabilizando atualizações para milhões de servidores Lenovo" },
-        { value: "2h → 30min", label: "Sincronização ServiceNow ↔ XClarity One, com requisições em lote (até 200 dispositivos) e cache" },
-        { value: "~25%", label: "Do tempo original de processamento da sincronização de dispositivos" },
-        { value: "5.000", label: "Dispositivos por Hub do XClarity One suportados pela plataforma em que atuei" },
       ],
     },
     experience: {
@@ -255,98 +158,25 @@ window.CONTENT = {
           company: "CESAR",
           role: "Engenheiro de Software",
           period: "Out 2020 – Atual",
-          projects: [
-            {
-              name: "Lenovo Labrador",
-              summary: "Automação de build de firmware e drivers para servidores Lenovo",
-              bullets: [
-                "Participei de decisões de arquitetura e construí microsserviços Python/Flask e suas APIs REST",
-                "Integração com a API GraphQL do GitHub para detectar novos drivers e disparar o build",
-                "Montei um cluster Kubernetes bare metal com kubeadm: CNI, Ingress, Volumes e Autoscaling",
-                "Desenhei um sistema de build de drivers Linux baseado em KVM, automatizado com Flask e Paramiko",
-                "CI/CD com Jenkins, Nexus e Ansible, um pipeline por microsserviço",
-                "Dashboards Grafana/Prometheus, logs no Graylog, jobs no Control-M, testes unitários e smoke tests",
-                "Resultado: build e empacotamento caíram de dias para menos de 1 hora",
-              ],
-            },
-            {
-              name: "Atlas / Lenovo XClarity One",
-              summary: "Gestão global de servidores, analytics e predição de falhas",
-              bullets: [
-                "Microsserviços com Python/FastAPI e Node.js/Express em time distribuído globalmente",
-                "Processamento assíncrono com RabbitMQ, incluindo fluxos de predição de falha de memória",
-                "Dono de microsserviço: revisão de Merge Requests e decisões técnicas",
-                "App ServiceNow com integração bidirecional (dispositivos, eventos, incidentes), protegida com JWT, API Keys e RBAC",
-                "Lotes e cache reduziram a sincronização de ~2h para 30min (~25% do tempo original)",
-                "Atuei como Scrum Master: Planning, Refinamento e Scrum of Scrums",
-              ],
-            },
-            {
-              name: "Jabil · Market Intelligence",
-              summary: "Identificação de novos clientes com dados",
-              bullets: [
-                "Extração de dados, análise exploratória, modelos de Árvore de Decisão e Random Forest",
-                "Dashboards com backend Django e frontend Angular",
-              ],
-            },
-            {
-              name: "Plataforma Jovem · Caixa Econômica Federal",
-              summary: "MVP bancário para jovens de 12 a 17 anos",
-              bullets: [
-                "Funcionalidades de educação financeira e controle parental",
-                "Frontend Angular, backend Spring Boot, depois migrado para Quarkus",
-              ],
-            },
-          ],
+          summary: "Microsserviços em Python e Node.js, pipelines de CI/CD, Kubernetes bare metal e processamento assíncrono, com times internacionais.",
         },
         {
           company: "Pitang Consultoria e Sistemas",
           role: "Desenvolvedor de Software",
           period: "Jun 2019 – Set 2020",
-          projects: [
-            {
-              name: "Secretaria de Educação de Pernambuco",
-              summary: "Serviços públicos para cidadãos e servidores",
-              bullets: [
-                "Desenvolvi Cartão Alimentação, Educa-PE, PE no Campus e Ganhe o Mundo",
-                "Atuei no Educa-PE durante a migração das escolas para o ensino remoto na COVID-19",
-                "ETL com Pentaho Data Integration, DevOps e banco de dados",
-                "Stack: C#, Docker, Linux/Windows Server, TFS, IIS, Jenkins",
-              ],
-            },
-          ],
+          summary: "Sistemas web, ETL e DevOps para serviços públicos de educação.",
         },
         {
           company: "Secretaria da Controladoria-Geral do Estado de Pernambuco (SCGE-PE)",
           role: "Coordenador de Apoio ao Desenvolvimento de Sistemas",
           period: "2016 – 2019",
-          projects: [
-            {
-              name: "Portal da Transparência & Ouvidoria-Geral",
-              summary: "Transparência pública do Estado de Pernambuco",
-              bullets: [
-                "Dashboards e ETL automatizado para o Portal da Transparência (milhares de acessos diários)",
-                "Ajudei a modernizar a plataforma de transparência do estado",
-                "Desenvolvi e mantive ferramentas da rede de ouvidorias do estado",
-                "Stack: Java, Python, JavaScript, PHP, Pentaho",
-              ],
-            },
-          ],
+          summary: "Dashboards, ETL automatizado e ferramentas para transparência pública e ouvidoria.",
         },
         {
           company: "PERPART",
           role: "Desenvolvedor de Software · Estagiário de Suporte de TI",
           period: "2015 – 2016",
-          projects: [
-            {
-              name: "SISRF · Sistema de Regularização Fundiária",
-              summary: "Para o programa Meu Imóvel Legal",
-              bullets: [
-                "Desenvolvi o SISRF com PHP e JavaScript",
-                "Suporte a ambientes Linux e Windows Server, automação de tarefas com Bash",
-              ],
-            },
-          ],
+          summary: "Desenvolvimento web com PHP e JavaScript e suporte a ambientes Linux e Windows Server.",
         },
       ],
     },
@@ -379,8 +209,8 @@ window.CONTENT = {
     education: {
       title: "Formação & certificações",
       items: [
-        { title: "Bacharelado em Sistemas de Informação", org: "UFRPE · 2021" },
-        { title: "Técnico em Informática (Programação e Redes)", org: "Leiaut Carielo · 2016" },
+        { title: "Bacharelado em Sistemas de Informação", org: "UFRPE" },
+        { title: "Técnico em Informática (Programação e Redes)", org: "Leiaut Carielo" },
         { title: "IA para Desenvolvedores", org: "CESAR School" },
         { title: "Google Cloud Fundamentals", org: "Google Cloud" },
         { title: "Pentaho CE: Ferramentas Avançadas (PDI, CTools, PWS)", org: "Pentaho" },
